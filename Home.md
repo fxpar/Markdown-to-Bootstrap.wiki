@@ -1,1 +1,2 @@
-Welcome to the Markdown-to-Bootstrap wiki!
+# Markdown to Bootstrap Component Specification
+Discussion pages
